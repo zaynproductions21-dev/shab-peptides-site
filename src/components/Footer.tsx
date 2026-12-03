@@ -109,9 +109,13 @@ export default function Footer({ variant = "light" }: FooterProps) {
                 { label: "Why Premio", href: "/why-premio" },
                 { label: "Quality & Testing", href: "/quality" },
                 { label: "Research Guidelines", href: "/guidelines" },
+                // /what-are-peptides was built for GEO in 3a200e3 and had no
+                // internal link from anywhere, so nothing passed to it.
+                { label: "What Are Peptides?", href: "/what-are-peptides" },
                 { label: "Reconstitution Calculator", href: "/reconstitution-calculator" },
                 { label: "Institutional Accounts", href: "/institutional" },
                 { label: "About Us", href: "/about" },
+                { label: "Press Releases", href: "/press" },
               ].map((item) => (
                 <li key={item.label}>
                   <Link href={item.href} className={`text-sm ${s.text} ${s.hover} transition-colors`}>
@@ -130,6 +134,7 @@ export default function Footer({ variant = "light" }: FooterProps) {
               {[
                 { label: "Contact Us", href: "/contact" },
                 { label: "FAQ", href: "/faq" },
+                { label: "Certificates of Analysis", href: "/certificates-of-analysis" },
                 { label: "Delivery & Returns", href: "/delivery" },
                 { label: "Legal Compliance", href: "/compliance" },
               ].map((item) => (
