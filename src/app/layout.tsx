@@ -99,25 +99,30 @@ document.documentElement.classList.add('pm-reveal');
         }}
       />
       <RevealController />
+        {/* Google Consent Mode v2 defaults — DENIED, before anything else runs.
+            The GTM container itself is no longer injected here: it is loaded by
+            components/Analytics.tsx only after an explicit accept. This script
+            is the second layer, so that any tag which does reach the page is
+            already forbidden from writing storage, and so that a tag firing in
+            the gap before our 'update' lands is denied rather than granted.
+
+            wait_for_update holds tags briefly so a returning visitor's stored
+            'accepted' can be applied before anything decides to drop out.
+
+            functionality_storage and security_storage stay granted: they are
+            strictly necessary and consent is not required for them.
+
+            The <noscript> iframe that used to sit here has been removed. With
+            JavaScript off there is no way to ask for or record consent, so an
+            unconditional tracking iframe could never be justified — it was the
+            one path that fired for every visitor regardless of choice. */}
         <Script
-          id="gtm"
-          strategy="afterInteractive"
+          id="consent-defaults"
+          strategy="beforeInteractive"
           dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-NRFW3QTF');`,
+            __html: `window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};window.gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',personalization_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});`,
           }}
         />
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-NRFW3QTF"
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-          />
-        </noscript>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
