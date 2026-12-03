@@ -1,4 +1,5 @@
 import Link from "next/link";
+import CookiePreferencesButton from "@/components/CookiePreferencesButton";
 
 type Variant = "light" | "dark" | "minimal" | "editorial" | "bold" | "warm";
 
@@ -74,8 +75,17 @@ export default function Footer({ variant = "light" }: FooterProps) {
               The UK&rsquo;s trusted supplier of high-purity research peptides for academic
               and pharmaceutical institutions.
             </p>
+            {/* This used to read "Prefer raw lyophilised powders? See
+                premiopeptidesuk.co.uk", which implied powders were not sold
+                here. They are: both sites read the same PublishOS catalogue
+                (clientId cl_mo71hxje), and of its 30 products 23 are
+                lyophilised powder and 7 are pens. The sister site applies an
+                isPowderRaw filter and shows only the powders, so it is a
+                strict subset — the old line sent powder customers away from
+                the fuller catalogue to a narrower one. */}
             <p className={`mt-3 text-xs ${s.text}`}>
-              Prefer raw lyophilised powders? See{" "}
+              Pre-loaded pens and raw lyophilised powders are both stocked here.
+              For powders only, see{" "}
               <a href="https://premiopeptidesuk.co.uk" target="_blank" rel="noopener noreferrer" className={`underline ${s.hover}`}>
                 premiopeptidesuk.co.uk →
               </a>
@@ -187,6 +197,9 @@ export default function Footer({ variant = "light" }: FooterProps) {
               <Link href="/terms" className={`${s.hover} transition-colors`}>Terms of Service</Link>
               <Link href="/cookies" className={`${s.hover} transition-colors`}>Cookie Policy</Link>
               <Link href="/delivery" className={`${s.hover} transition-colors`}>Delivery &amp; Returns</Link>
+              {/* Withdrawal has to be as easy as consent, so it belongs beside
+                  the policy links rather than buried on /cookies. */}
+              <CookiePreferencesButton className={`${s.hover} transition-colors cursor-pointer`} />
             </div>
           </div>
         </div>
