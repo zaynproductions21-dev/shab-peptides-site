@@ -80,6 +80,25 @@ Note the canonical primary button below carries `text-white` on `bg-editorial-ac
 `text-sm` — that combination is one of the failures. Fix it to `bg-editorial-accent-dark`
 when you next touch it, keeping `hover:bg-editorial-accent` for the lift.
 
+### The `@theme inline` trap — most tokens are NOT CSS variables
+
+`globals.css` declares the palette inside `@theme inline`, which **inlines the
+value into each utility** and does not emit the name as a `:root` variable.
+Measured against the served stylesheet (2026-12-02), only these exist as real
+variables: `--color-editorial-accent`, `-accent-dark`, `-border`, `-muted`,
+`-text`, plus `--color-cream` and `--color-white`.
+
+**`--color-editorial-surface`, `-green`, `-warm`, `-field` and `-accent-light`
+do not exist.** `fill="var(--color-editorial-surface)"` or
+`style={{ color: 'var(--color-editorial-green)' }}` resolves to nothing and
+fails silently — no error, no warning, just an unpainted element.
+
+So in SVG and anywhere else that needs a raw colour, **use the Tailwind
+utility, not the variable**: `fill-editorial-accent`, `stroke-editorial-border`,
+`fill-white`. Those generate on demand and always carry a real value. Verify
+after adding one by grepping the served CSS for the rule — a missing utility
+looks identical to a correct one in the JSX.
+
 ### Colour rules
 - **One accent.** Teal carries every interactive affordance. Do not add a second brand colour to create hierarchy — use weight, size and space instead.
 - Tints are `/5`, `/10`, `/15`, `/20` only. No other opacity steps.
