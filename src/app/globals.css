@@ -154,6 +154,65 @@ html.pm-reveal section.pm-in .pm-trace-fill { animation: pmFill 600ms ease-out 9
 html:not(.pm-reveal) .pm-trace-fill { opacity: 0.08; }
 @keyframes pmFill { from { opacity: 0; } to { opacity: 0.08; } }
 
+/* ── HERO FIGURE ──────────────────────────────────────────────────
+   The certificate assembling against the vial: the paper arrives, its three
+   result rows tick in, the vial rises beside it, then one accent line draws
+   from the certificate's batch field to the vial's label. That last line IS
+   the claim — the paperwork belongs to this container — and the figure makes
+   no other.
+
+   WAIVER, recorded deliberately, in the manner of openthepost's landing.css.
+   The house rule is that the hero does not animate, because it is above the
+   fold and holds the LCP. This is a LOAD animation on a decorative figure,
+   not a scroll reveal, and the text column is untouched: the h1, the lead,
+   both CTAs, the purity badge and the price card never move. The promise is
+   therefore readable at first paint, and no LCP candidate is ever hidden.
+
+   The longest single animation is 460ms, inside the 500ms house cap. The
+   sequence's wall clock is ~1.6s, which that cap does not govern — it governs
+   one transition, not a sequence.
+
+   Gated on html.pm-reveal, added pre-paint by the inline script in layout.tsx
+   only when IntersectionObserver exists AND the reader has not asked for
+   reduced motion. The hero needs no observer, so this over-gates slightly; a
+   second inline script in <head> is not worth the weight.
+
+   Every rule uses `both`, so each stage holds its own end state and nothing
+   waits on a class arriving later. There is deliberately NO structural hidden
+   state: with JavaScript off, not one rule below applies and the finished
+   drawing is simply present.
+
+   DO NOT reach these with `section:first-of-type > div > *`. The hero is
+   excluded from the reveal selectors by POSITION only (:not(:first-of-type)),
+   and RevealController slices it off the observed list, so nothing would ever
+   add .pm-in to it and the 2500ms failsafe never inspects it. Hiding the hero
+   structurally would strand it blank forever. For the same reason, promoting
+   the announcement banner <div> above the hero into a <section> would make
+   the hero the second section and hide every child of it — a one-line change
+   no test here would catch. */
+html.pm-reveal .pm-fig-sheet { animation: pmFigRise 400ms cubic-bezier(0.23, 1, 0.32, 1) 100ms both; }
+html.pm-reveal .pm-fig-row   { animation: pmFigIn 280ms ease-out both; }
+html.pm-reveal .pm-fig-row-1 { animation-delay: 380ms; }
+html.pm-reveal .pm-fig-row-2 { animation-delay: 450ms; }
+html.pm-reveal .pm-fig-row-3 { animation-delay: 520ms; }
+html.pm-reveal .pm-fig-vial  { animation: pmFigRise 400ms cubic-bezier(0.23, 1, 0.32, 1) 620ms both; }
+html.pm-reveal .pm-fig-field { animation: pmFigIn 220ms ease-out 980ms both; }
+html.pm-reveal .pm-fig-link  {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: pmDraw 460ms cubic-bezier(0.23, 1, 0.32, 1) 1060ms both;
+}
+html.pm-reveal .pm-fig-dot   { animation: pmFigIn 200ms ease-out 1420ms both; }
+
+@keyframes pmFigRise {
+  from { opacity: 0; transform: translateY(22px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes pmFigIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
 /* ── INTERACTION MOTION ───────────────────────────────────────────
    Enter curves only (ease-out), per the duration scale in the
    premio-design skill. Nothing here loops and nothing moves more than
@@ -222,6 +281,14 @@ html:not(.pm-reveal) .pm-trace-fill { opacity: 0.08; }
      mid-session leaves every armed card at opacity 0 — the gate class is
      already on <html> and no longer re-evaluated. */
   html.pm-reveal .pm-card { opacity: 1 !important; animation: none !important; transform: none !important; }
+  /* Hero figure. The reset above stops at a section's direct children, so
+     without these a reader who switches Reduce Motion ON mid-session leaves
+     the sheet, vial and link mid-sequence — the gate class is already on
+     <html> and is never re-evaluated. */
+  .pm-fig-sheet, .pm-fig-row, .pm-fig-vial, .pm-fig-field, .pm-fig-dot {
+    opacity: 1 !important; animation: none !important; transform: none !important;
+  }
+  .pm-fig-link { stroke-dashoffset: 0 !important; animation: none !important; }
   .pm-trace { stroke-dashoffset: 0 !important; animation: none !important; }
   .pm-trace-fill { opacity: 0.08 !important; animation: none !important; }
   *, *::before, *::after {
