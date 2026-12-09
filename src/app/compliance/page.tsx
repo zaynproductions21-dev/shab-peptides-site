@@ -4,7 +4,8 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "UK Peptide Regulations | Legal Compliance | Premio Peptides",
+  alternates: { canonical: "/compliance" },
+  title: { absolute: "UK Peptide Regulations | Legal Compliance | Premio Peptides" },
   description:
     "Understand the legal framework around research peptides in the UK. Premio Peptides supplies third-party tested compounds for research use only.",
 };

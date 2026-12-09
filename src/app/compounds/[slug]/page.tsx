@@ -21,7 +21,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const compound = await getCompoundBySlug(slug);
   if (!compound) return {};
   return {
-    title: compound.metaTitle,
+    // The feed's metaTitle sometimes already names the brand; the layout template would add it again.
+    title: /Premio Peptides/.test(compound.metaTitle) ? { absolute: compound.metaTitle } : compound.metaTitle,
     description: compound.metaDescription,
     alternates: { canonical: `/compounds/${compound.slug}` },
     openGraph: {

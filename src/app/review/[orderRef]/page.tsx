@@ -7,7 +7,7 @@ import { getOrder } from "@/lib/publishos-orders";
 import { getCompounds } from "@/data/compounds";
 
 export const metadata: Metadata = {
-  title: "Leave a Review | Premio Peptides",
+  title: { absolute: "Leave a Review | Premio Peptides" },
   robots: { index: false, follow: false },
 };
 

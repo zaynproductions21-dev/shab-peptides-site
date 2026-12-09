@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { orgSchema, faqPageSchema } from "@/lib/schema";
-import Image from "next/image";
 import ChromatogramFigure from "@/components/ChromatogramFigure";
+import CertificateFigure from "@/components/CertificateFigure";
 import Link from "next/link";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -20,7 +20,7 @@ import {
 } from "./verification";
 
 export const metadata: Metadata = {
-  title: "Premio Peptides | UK Research Peptide Supplier — Same-Day Dispatch, COA Included",
+  title: { absolute: "Premio Peptides | UK Research Peptide Supplier — Same-Day Dispatch, COA Included" },
   description:
     "UK's leading research peptide supplier. Preloaded pens, 99%+ purity, third-party certificates of analysis, same-day dispatch before 2pm. Retatrutide, GHK-Cu, BPC-157/TB-500 stacks in stock.",
   alternates: { canonical: "/" },
@@ -126,17 +126,15 @@ export default async function V1Editorial() {
 
             {/* Hero product showcase */}
             <div className="relative">
-              <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl relative border border-editorial-border">
-                <Image
-                  src="/generated/hero-0.webp"
-                  alt="Laboratory glassware on a white bench — a conical flask, a labelled bottle and three beakers — with microscopes behind"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  priority
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-editorial-text/30 to-transparent" />
-              </div>
+              {/* A drawn figure, not a photograph. The generated lab photo that
+                  was here implied an in-house laboratory Premio does not have —
+                  the same defect already retracted in e7ebd76 (two AI "team"
+                  laboratory images) and bbbf91f (a generated lab photo replaced
+                  by an illustrative chromatogram). An inline SVG is also not an
+                  LCP candidate, so the LCP moves to the h1, which paints
+                  immediately in the fallback face via next/font's display:swap
+                  rather than waiting on a 155KB raster. */}
+              <CertificateFigure />
               {/* Floating product card */}
               {heroProduct && (
                 <Link href={`/compounds/${heroProduct.slug}`} className="absolute -bottom-6 -left-4 rounded-xl bg-white shadow-xl border border-editorial-border p-4 max-w-[220px] hover:shadow-2xl transition-shadow block">

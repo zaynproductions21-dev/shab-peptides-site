@@ -4,7 +4,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Why Premio Peptides | Comparison, Customer Journey & Quality Pipeline",
+  title: { absolute: "Why Premio Peptides | Comparison, Customer Journey & Quality Pipeline" },
   description:
     "How Premio Peptides differs from grey-market suppliers. Side-by-side comparison, the order-to-bench customer journey, and our 8-stage quality pipeline.",
   alternates: { canonical: "/why-premio" },

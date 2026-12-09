@@ -35,7 +35,7 @@ async function loadOrder(orderRef: string): Promise<Order | null> {
 export async function generateMetadata({ params }: { params: Promise<{ orderRef: string }> }): Promise<Metadata> {
   const { orderRef } = await params;
   return {
-    title: `Track order #${orderRef} · Premio Peptides`,
+    title: { absolute: `Track order #${orderRef} · Premio Peptides` },
     description: "Track your Premio Peptides order dispatched via Royal Mail.",
     robots: { index: false, follow: false },
   };

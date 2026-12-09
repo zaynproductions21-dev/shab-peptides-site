@@ -3,7 +3,8 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Delivery & Returns | Premio Peptides UK",
+  alternates: { canonical: "/delivery" },
+  title: { absolute: "Delivery & Returns | Premio Peptides UK" },
   description:
     "Same-day dispatch before 2pm. Tracked UK delivery. Temperature-controlled packaging. Free standard delivery over £175. Returns policy for Premio Peptides.",
 };

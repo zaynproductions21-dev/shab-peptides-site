@@ -23,7 +23,11 @@ const STATIC_PATHS = [
   { path: "/institutional", lastModified: "2026-04-25" },
   { path: "/reconstitution-calculator", lastModified: "2026-05-07" },
   { path: "/batch-verifier", lastModified: "2026-05-18" },
-  { path: "/goal-matcher", lastModified: "2026-05-18" },
+  // /goal-matcher was removed in 0919015 (the Oct 2026 compliance scrub) but
+  // left in this list, so sitemap.xml advertised a 404 for six weeks. /quiz is
+  // the page that replaced it.
+  { path: "/quiz", lastModified: "2026-10-15" },
+  { path: "/research-pathway", lastModified: "2026-10-15" },
   { path: "/why-premio", lastModified: "2026-05-07" },
   { path: "/compliance", lastModified: "2026-04-25" },
   { path: "/terms", lastModified: "2026-04-25" },

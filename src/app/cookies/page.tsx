@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import CookiePreferencesButton from "@/components/CookiePreferencesButton";
 
 export const metadata: Metadata = {
-  title: "Cookie Policy | Premio Peptides",
+  alternates: { canonical: "/cookies" },
+  title: { absolute: "Cookie Policy | Premio Peptides" },
   description:
     "Cookie policy for Premio Peptides. How we use cookies and similar technologies on premiopeptides.co.uk, and how to manage your preferences.",
 };
@@ -74,7 +76,17 @@ export default function CookiesPage() {
 
             <div>
               <h2 className="font-serif text-xl font-bold text-editorial-text mb-3">Managing Your Cookie Preferences</h2>
-              <p>You can control and manage cookies through your browser settings. Most browsers allow you to:</p>
+              <p>
+                If you have already answered our cookie banner, you can change that
+                answer or withdraw it at any time — use the button below, or the
+                &ldquo;Manage cookies&rdquo; link at the foot of any page. Withdrawing
+                stops analytics collection and clears the identifier associated with
+                your visits.
+              </p>
+              <p className="mt-3">
+                <CookiePreferencesButton className="inline-flex items-center justify-center rounded-lg bg-editorial-accent px-7 py-3.5 text-sm font-semibold text-white hover:bg-editorial-accent-dark transition-colors shadow-sm cursor-pointer" />
+              </p>
+              <p className="mt-4">You can also control cookies through your browser settings. Most browsers allow you to:</p>
               <ul className="mt-2 list-disc pl-5 space-y-1">
                 <li>View what cookies are stored and delete them individually</li>
                 <li>Block third-party cookies</li>
@@ -83,6 +95,7 @@ export default function CookiesPage() {
                 <li>Delete all cookies when you close your browser</li>
               </ul>
               <p className="mt-2">Blocking or deleting cookies may affect the functionality of this website. Strictly necessary cookies cannot be disabled without impairing core site features.</p>
+              <p className="mt-2">Note that browser settings alone will not reset the choice you made in our cookie banner: that is stored in your browser&rsquo;s local storage for this site, not in a cookie. Use the button above to change it.</p>
             </div>
 
             <div>

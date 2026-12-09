@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import { getBlogPosts } from "@/data/blog";
 
 export const metadata: Metadata = {
-  title: "Research Peptide Blog | Premio Peptides UK",
+  title: { absolute: "Research Peptide Blog | Premio Peptides UK" },
   description:
     "Latest research, protocols, and product information from Premio Peptides. Long-form articles on peptide chemistry, storage, reconstitution, and emerging compounds.",
   alternates: { canonical: "/blog" },

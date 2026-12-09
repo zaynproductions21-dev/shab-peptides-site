@@ -4,7 +4,8 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Peptide Research Guidelines | Premio Peptides UK",
+  alternates: { canonical: "/guidelines" },
+  title: { absolute: "Peptide Research Guidelines | Premio Peptides UK" },
   description:
     "Essential handling, storage, reconstitution and safety guidelines for research peptides. Premio Peptides supplies UK researchers with third-party verified peptides for laboratory use only.",
 };

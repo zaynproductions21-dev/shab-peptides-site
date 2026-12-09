@@ -5,7 +5,8 @@ import Footer from "@/components/Footer";
 import QuoteForm from "@/components/QuoteForm";
 
 export const metadata: Metadata = {
-  title: "Contact Premio Peptides | UK Research Peptide Supplier",
+  alternates: { canonical: "/contact" },
+  title: { absolute: "Contact Premio Peptides | UK Research Peptide Supplier" },
   description:
     "Contact Premio Peptides — the UK's fastest research peptide supplier. Same-day dispatch by 2pm. Get in touch for order support, technical queries, and CoA requests.",
 };

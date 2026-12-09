@@ -5,15 +5,15 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import { QuizFunnel } from "./QuizFunnel";
 
 export const metadata: Metadata = {
-  title: "Find your research protocol — Premio Peptides",
+  title: { absolute: "Find your research protocol — Premio Peptides" },
   description:
     "Five questions, sixty seconds. Match to the compounds and stacks studied in the peer-reviewed literature for your research pathway. Batch-specific CoA on every recommendation. For laboratory and research use only.",
-  alternates: { canonical: "https://www.premiopeptides.co.uk/quiz" },
+  alternates: { canonical: "https://premiopeptides.co.uk/quiz" },
   openGraph: {
     title: "Find your research protocol — Premio Peptides",
     description:
       "Five questions, sixty seconds. Pathway language only, MHRA-compliant. Batch-specific CoA on every recommendation.",
-    url: "https://www.premiopeptides.co.uk/quiz",
+    url: "https://premiopeptides.co.uk/quiz",
     type: "website",
   },
 };
