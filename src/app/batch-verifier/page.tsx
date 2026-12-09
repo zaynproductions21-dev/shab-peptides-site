@@ -8,12 +8,12 @@ export const metadata: Metadata = {
   title: { absolute: "Batch Verifier — Premio Peptides" },
   description:
     "Enter the batch code from your Premio Peptides pen sticker to view the third-party HPLC Certificate of Analysis, purity score and dispatch date for that exact batch.",
-  alternates: { canonical: "https://www.premiopeptides.co.uk/batch-verifier" },
+  alternates: { canonical: "https://premiopeptides.co.uk/batch-verifier" },
   openGraph: {
     title: "Verify your Premio Peptides batch",
     description:
       "Paste your batch code, see the third-party HPLC CoA and purity for that exact pen.",
-    url: "https://www.premiopeptides.co.uk/batch-verifier",
+    url: "https://premiopeptides.co.uk/batch-verifier",
     type: "website",
   },
 };

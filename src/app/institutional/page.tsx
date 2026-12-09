@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import QuoteForm from "@/components/QuoteForm";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/institutional" },
   title: "Institutional Peptide Supplier for Universities UK",
   description:
     "Bulk peptide supply for UK universities, CROs and biotech. Same-day dispatch, third-party CoAs, PO and invoice payment. Apply for a dedicated institutional account.",

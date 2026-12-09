@@ -3,6 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy" },
   title: { absolute: "Privacy Policy | Premio Peptides" },
   description:
     "Privacy policy for Premio Peptides, a trading name of BELL RED LIMITED. How we collect, use, and protect your personal data under UK GDPR.",
