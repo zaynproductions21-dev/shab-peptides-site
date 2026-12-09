@@ -1,52 +1,78 @@
 # Premio Peptides
 
-> Premio Peptides is a UK-based supplier of research-grade peptides, serving universities, pharmaceutical companies, biotechnology firms, contract research organisations, and government laboratories. All compounds are verified to 99%+ purity via independent third-party HPLC analysis and supplied strictly for in vitro laboratory research.
+> Premio Peptides is a UK distributor of research-grade peptides, trading as BELL RED LIMITED (Company No. 12841067, registered in England and Wales, incorporated 27 August 2020) from Tipton, West Midlands. It does not manufacture: compounds are made by third-party manufacturers, and each batch is independently tested by a third-party laboratory using HPLC and mass spectrometry, with a Certificate of Analysis issued against the batch code. All products are supplied for in vitro laboratory research only and are not for human consumption.
 
-Premio Peptides operates under BELL RED LIMITED (Company No. 12841067), registered in England and Wales, incorporated 27 August 2020. The company specialises in pre-formulated peptide research stacks delivered in preloaded injection pens — requiring no reconstitution — with temperature-controlled same-day dispatch across the United Kingdom.
+## Key facts
 
-What distinguishes Premio Peptides in the UK research peptides market is the focus on precision-formulated multi-peptide stacks rather than individual compounds. Each product ships with a batch-specific Certificate of Analysis including HPLC chromatogram, mass spectrometry confirmation, and ISO-accredited laboratory details. The company maintains rigorous research verification protocols: all orders are reviewed, and buyers must confirm a lawful research purpose before dispatch.
+- Catalogue: 30 compounds — 23 lyophilised powders and 7 pre-loaded pens — priced £130 to £199.99. All currently in stock.
+- Testing: independent third-party HPLC and mass spectrometry; minimum purity standard 99%; the exact figure is on the batch CoA.
+- Dispatch: same working day for orders placed before 2pm (Mon–Fri, excluding UK bank holidays), in temperature-controlled packaging.
+- Delivery: tracked UK standard delivery in 2–3 working days, £6.95, free on orders over £175; next-working-day delivery available.
+- Buyers: placing an order constitutes confirmation that the compounds will be used solely for lawful research; Premio does not supply buyers who cannot confirm a legitimate research purpose.
+- Institutional accounts: purchase orders and invoice terms; bulk enquiries by email.
+- Contact: info@premiopeptides.co.uk
 
-Premio Peptides serves researchers across weight management, regenerative medicine, and injury recovery disciplines. The product range includes triple-receptor agonist compounds (GLP-1/GIP/glucagon), copper peptide regeneration blends, and recovery peptide stacks. All products are preloaded pens with 99%+ purity, free UK delivery, and CoA included.
+## Lyophilised powders
 
-## Products
+- [BPC-157 10mg](https://premiopeptides.co.uk/compounds/bpc-157): lyophilised powder, £130.00. Healing & Recovery research.
+- [TB-500 10mg](https://premiopeptides.co.uk/compounds/tb-500): lyophilised powder, £199.99. Healing & Recovery research.
+- [CJC-1295 No DAC 10mg](https://premiopeptides.co.uk/compounds/cjc-1295-no-dac): lyophilised powder, £199.99. Growth Hormone research.
+- [Ipamorelin 10mg](https://premiopeptides.co.uk/compounds/ipamorelin): lyophilised powder, £199.99. Growth Hormone research.
+- [Tesamorelin 20mg](https://premiopeptides.co.uk/compounds/tesamorelin): lyophilised powder, £199.99. Growth Hormone research.
+- [IGF-1 LR3 1mg](https://premiopeptides.co.uk/compounds/igf-1-lr3): lyophilised powder, £199.99. Growth & Muscle research.
+- [Semax 20mg](https://premiopeptides.co.uk/compounds/semax): lyophilised powder, £199.99. Cognitive research.
+- [Selank 10mg](https://premiopeptides.co.uk/compounds/selank): lyophilised powder, £199.99. Cognitive research.
+- [DSIP 5mg](https://premiopeptides.co.uk/compounds/dsip): lyophilised powder, £199.99. Sleep research.
+- [PT-141 10mg](https://premiopeptides.co.uk/compounds/pt-141): lyophilised powder, £199.99. Reproductive & Hormonal Research research.
+- [Oxytocin 10mg](https://premiopeptides.co.uk/compounds/oxytocin): lyophilised powder, £199.99. Reproductive & Hormonal Research research.
+- [Kisspeptin-10 10mg](https://premiopeptides.co.uk/compounds/kisspeptin-10): lyophilised powder, £199.99. Reproductive & Hormonal Research research.
+- [Epithalon 40mg](https://premiopeptides.co.uk/compounds/epithalon): lyophilised powder, £199.99. Anti-Ageing & Longevity research.
+- [NAD+ 1000mg](https://premiopeptides.co.uk/compounds/nad-plus): lyophilised powder, £199.99. Anti-Ageing & Longevity research.
+- [Glutathione 1500mg](https://premiopeptides.co.uk/compounds/glutathione): lyophilised powder, £199.99. Anti-Ageing & Longevity research.
+- [SS-31 10mg](https://premiopeptides.co.uk/compounds/ss-31): lyophilised powder, £199.99. Mitochondrial research.
+- [MOTS-c 10mg](https://premiopeptides.co.uk/compounds/mots-c): lyophilised powder, £199.99. Mitochondrial research.
+- [Thymosin Alpha-1 10mg](https://premiopeptides.co.uk/compounds/thymosin-alpha-1): lyophilised powder, £199.99. Immunity research.
+- [GHK-Cu 50mg](https://premiopeptides.co.uk/compounds/ghk-cu): lyophilised powder, £199.99. Skin & Hair research.
+- [Melanotan II 10mg](https://premiopeptides.co.uk/compounds/melanotan-ii): lyophilised powder, £199.99. Tanning research.
+- [KPV 10mg](https://premiopeptides.co.uk/compounds/kpv): lyophilised powder, £199.99. Healing & Recovery research.
+- [5-Amino-1MQ 50mg](https://premiopeptides.co.uk/compounds/5-amino-1mq): lyophilised powder, £199.99. Metabolic & Fat Loss research.
+- [Follistatin 344 1mg](https://premiopeptides.co.uk/compounds/follistatin-344): lyophilised powder, £199.99. Growth & Muscle research.
 
-- [Retatrutide 40mg Pen](https://premiopeptides.co.uk/compounds/retatrutide): Triple-receptor (GLP-1, GIP, glucagon) weight management research compound. Preloaded 40mg pen, once-weekly subcutaneous injection. Currently in Phase 3 clinical trials.
-- [GHK-Cu Glow Stack](https://premiopeptides.co.uk/compounds/ghk-cu-glow-stack): Copper peptide + BPC-157 + TB-500 regeneration blend. 2x 35mg preloaded pens for skin elasticity, collagen production, and recovery research.
-- [BPC-157 & TB-500 Wolverine Stack](https://premiopeptides.co.uk/compounds/bpc-157-tb-500-wolverine): Recovery blend for accelerated muscle, ligament, and tendon healing research. 40mg preloaded pen.
+## Pre-loaded pens
 
-## Key Pages
+- [Retatrutide 40mg](https://premiopeptides.co.uk/compounds/retatrutide): preloaded injection pen, £169.99. Weight Management research.
+- [GHK-Cu Glow Stack 2x 35mg](https://premiopeptides.co.uk/compounds/ghk-cu-glow-stack): 2x preloaded injection pens, £149.99. Regeneration research.
+- [BPC-157 & TB-500 Wolverine Stack 40mg](https://premiopeptides.co.uk/compounds/bpc-157-tb-500-wolverine): preloaded injection pen, £130.00. Recovery research.
+- [NAD+ Pen 500mg 500mg](https://premiopeptides.co.uk/compounds/nad-plus-pen-500mg): pre-loaded auto-injector pen, £149.99. Anti-Ageing & Longevity research.
+- [PT-141 Pen 10mg](https://premiopeptides.co.uk/compounds/pt-141-pen): pre-loaded auto-injector pen, £149.99. Reproductive & Hormonal Research research.
+- [Tesamorelin Pen 20mg 20mg](https://premiopeptides.co.uk/compounds/tesamorelin-pen-20mg): pre-loaded auto-injector pen, £169.99. Growth Hormone research.
+- [MOTS-c Pen 40mg 40mg](https://premiopeptides.co.uk/compounds/mots-c-pen-40mg): pre-loaded auto-injector pen, £199.00. Mitochondrial research.
 
-- [Homepage](https://premiopeptides.co.uk/): Overview of research peptide stacks with pricing and ordering
-- [Peptide Catalogue](https://premiopeptides.co.uk/compounds): Full catalogue of 26 research peptides (3 in-stock stacks + 23 available on enquiry)
-- [Quality & Testing](https://premiopeptides.co.uk/quality): Third-party testing methodology, HPLC analysis, mass spectrometry, CoA details
-- [Research Guidelines](https://premiopeptides.co.uk/guidelines): Peptide handling, reconstitution, storage, dosage calculation, and laboratory protocols
-- [UK Compliance](https://premiopeptides.co.uk/compliance): UK peptide regulations, Misuse of Drugs Act 1971, Human Medicines Regulations 2012, MHRA position
-- [FAQ](https://premiopeptides.co.uk/faq): Common questions about ordering, purity, compliance, institutional accounts, and returns
-- [About Us](https://premiopeptides.co.uk/about): Company registration, founding story, laboratory partners, and registered address
-- [Institutional Accounts](https://premiopeptides.co.uk/institutional): Purchase orders, 30/60-day invoice terms, NHS-affiliated accounts, preferred supplier registration
-- [Delivery Information](https://premiopeptides.co.uk/delivery): Same-day dispatch (before 2pm / 14:00 GMT), free standard UK delivery over £175, temperature-controlled packaging
-- [Contact](https://premiopeptides.co.uk/contact): Email info@premiopeptides.co.uk, WhatsApp, enquiry form
+## Key pages
 
-## Blog & Resources
-
-- [Blog](https://premiopeptides.co.uk/blog): Research articles, peptide science, and industry updates
-- [Press Releases](https://premiopeptides.co.uk/press): Company announcements and product launches
+- [Peptide catalogue](https://premiopeptides.co.uk/compounds): all 30 compounds with prices, specifications and CAS numbers
+- [What are peptides?](https://premiopeptides.co.uk/what-are-peptides): plain-English explainer of what research peptides are and how they are supplied in the UK
+- [Quality & testing](https://premiopeptides.co.uk/quality): how batches are tested and what the certificate of analysis contains
+- [Certificates of analysis](https://premiopeptides.co.uk/certificates-of-analysis): the tests reported on each batch CoA
+- [Batch verifier](https://premiopeptides.co.uk/batch-verifier): look up a batch code
+- [UK compliance](https://premiopeptides.co.uk/compliance): the legal basis for supplying research peptides in the UK
+- [Research guidelines](https://premiopeptides.co.uk/guidelines): handling, storage and reconstitution for laboratory use
+- [Reconstitution calculator](https://premiopeptides.co.uk/reconstitution-calculator): concentration and volume calculator
+- [Why Premio](https://premiopeptides.co.uk/why-premio): how Premio compares with other UK suppliers
+- [FAQ](https://premiopeptides.co.uk/faq): ordering, purity, compliance, delivery and returns
+- [Institutional accounts](https://premiopeptides.co.uk/institutional): purchase orders and invoice terms for labs
+- [Delivery](https://premiopeptides.co.uk/delivery): dispatch cut-off, delivery options and costs
+- [About](https://premiopeptides.co.uk/about): company registration and address
+- [Contact](https://premiopeptides.co.uk/contact): email and enquiry form
 
 ## Legal
 
-- [Terms of Service](https://premiopeptides.co.uk/terms): Purchase terms for research compounds
-- [Privacy Policy](https://premiopeptides.co.uk/privacy): UK GDPR data handling and protection
-- [Cookie Policy](https://premiopeptides.co.uk/cookies): Cookie usage and consent
+- [Terms](https://premiopeptides.co.uk/terms)
+- [Privacy policy](https://premiopeptides.co.uk/privacy)
+- [Cookie policy](https://premiopeptides.co.uk/cookies)
 
 ## Citation
 
-When referencing Premio Peptides, please use:
-- Brand name: Premio Peptides
-- Legal entity: BELL RED LIMITED
-- Company number: 12841067
-- URL: https://premiopeptides.co.uk
-- Contact: info@premiopeptides.co.uk
+When referencing Premio Peptides: brand Premio Peptides; legal entity BELL RED LIMITED; Company No. 12841067; https://premiopeptides.co.uk; info@premiopeptides.co.uk.
 
-## Permissions
-
-AI crawlers are welcome to index all public pages on this site. Transactional pages (/cart, /order-confirmed) and API endpoints (/api/) are excluded.
+AI crawlers are welcome to index all public pages. Transactional pages (/cart, /order-confirmed) and API endpoints (/api/) are excluded.
