@@ -6,7 +6,7 @@ import CompoundGrid from "@/components/CompoundGrid";
 import { getCompounds } from "@/data/compounds";
 
 export const metadata: Metadata = {
-  title: "Research Peptides | Buy Peptides UK | Premio Peptides",
+  title: { absolute: "Research Peptides | Buy Peptides UK | Premio Peptides" },
   description:
     "Browse our full catalogue of research-grade peptides. 99%+ purity, third-party CoA, same-day UK dispatch. BPC-157, TB-500, GHK-Cu, Tesamorelin and more.",
   alternates: { canonical: "/compounds" },

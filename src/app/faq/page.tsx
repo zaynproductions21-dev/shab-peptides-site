@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import { getFAQs, type FAQItem } from "@/data/faq";
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions | Research Peptides UK | Premio Peptides",
+  title: { absolute: "Frequently Asked Questions | Research Peptides UK | Premio Peptides" },
   description:
     "Answers to common questions about buying research peptides in the UK. Purity, certificates of analysis, legality, dispatch, pricing, and more from Premio Peptides.",
   alternates: { canonical: "/faq" },

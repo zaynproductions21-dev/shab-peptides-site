@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import CookiePreferencesButton from "@/components/CookiePreferencesButton";
 
 export const metadata: Metadata = {
-  title: "Cookie Policy | Premio Peptides",
+  title: { absolute: "Cookie Policy | Premio Peptides" },
   description:
     "Cookie policy for Premio Peptides. How we use cookies and similar technologies on premiopeptides.co.uk, and how to manage your preferences.",
 };

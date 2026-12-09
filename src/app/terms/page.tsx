@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Terms of Service | Premio Peptides",
+  title: { absolute: "Terms of Service | Premio Peptides" },
   description:
     "Terms and conditions for purchasing research peptides from Premio Peptides, a trading name of BELL RED LIMITED. Research use only.",
 };

@@ -37,7 +37,7 @@ import { orgSchema, faqPageSchema, SITE_URL } from "@/lib/schema";
  */
 
 export const metadata: Metadata = {
-  title: "What Are Peptides? A Research Scientist's Guide | Premio Peptides UK",
+  title: { absolute: "What Are Peptides? A Research Scientist's Guide | Premio Peptides UK" },
   description:
     "What peptides are, how they differ from proteins, how research peptides are synthesised, and how purity is verified by HPLC and mass spectrometry. Supplied for in vitro laboratory research only.",
   alternates: { canonical: `${SITE_URL}/what-are-peptides` },

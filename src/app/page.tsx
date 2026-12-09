@@ -20,7 +20,7 @@ import {
 } from "./verification";
 
 export const metadata: Metadata = {
-  title: "Premio Peptides | UK Research Peptide Supplier — Same-Day Dispatch, COA Included",
+  title: { absolute: "Premio Peptides | UK Research Peptide Supplier — Same-Day Dispatch, COA Included" },
   description:
     "UK's leading research peptide supplier. Preloaded pens, 99%+ purity, third-party certificates of analysis, same-day dispatch before 2pm. Retatrutide, GHK-Cu, BPC-157/TB-500 stacks in stock.",
   alternates: { canonical: "/" },

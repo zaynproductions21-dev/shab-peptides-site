@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const post = await getBlogPostBySlug(slug);
   if (!post) return {};
   return {
-    title: post.metaTitle || post.title,
+    title: /Premio Peptides/.test(post.metaTitle || post.title) ? { absolute: post.metaTitle || post.title } : post.metaTitle || post.title,
     description: post.metaDescription,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {

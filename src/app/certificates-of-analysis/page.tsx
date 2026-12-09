@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import { getCompounds } from "@/data/compounds";
 
 export const metadata: Metadata = {
-  title: "Certificates of Analysis | Third-Party Testing | Premio Peptides",
+  title: { absolute: "Certificates of Analysis | Third-Party Testing | Premio Peptides" },
   description:
     "Every Premio Peptides order includes a batch-specific Certificate of Analysis with HPLC chromatograms, mass spectrometry data, and ISO-accredited laboratory details. View our testing methodology.",
   alternates: { canonical: "/certificates-of-analysis" },

@@ -5,7 +5,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import { BatchVerifierForm } from "./BatchVerifierForm";
 
 export const metadata: Metadata = {
-  title: "Batch Verifier — Premio Peptides",
+  title: { absolute: "Batch Verifier — Premio Peptides" },
   description:
     "Enter the batch code from your Premio Peptides pen sticker to view the third-party HPLC Certificate of Analysis, purity score and dispatch date for that exact batch.",
   alternates: { canonical: "https://www.premiopeptides.co.uk/batch-verifier" },

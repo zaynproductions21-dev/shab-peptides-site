@@ -38,7 +38,7 @@ async function loadOrder(orderId: string): Promise<OrderShape | null> {
 export async function generateMetadata({ params }: { params: Promise<{ orderId: string }> }): Promise<Metadata> {
   const { orderId } = await params;
   return {
-    title: `Resupply order #${orderId} · Premio Peptides`,
+    title: { absolute: `Resupply order #${orderId} · Premio Peptides` },
     description: "Confirm, pause or cancel your Premio Peptides research standing order.",
     robots: { index: false, follow: false },
   };

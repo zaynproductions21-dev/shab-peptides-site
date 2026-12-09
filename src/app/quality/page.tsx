@@ -5,7 +5,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Research Peptides Certificate of Analysis | Premio Peptides UK",
+  title: { absolute: "Research Peptides Certificate of Analysis | Premio Peptides UK" },
   description:
     "Every Premio Peptides compound ships with third-party HPLC and mass spectrometry data. UK-stocked, same-day dispatch by 2pm. Research use only.",
   alternates: { canonical: "/quality" },

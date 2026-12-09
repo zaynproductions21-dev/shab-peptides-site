@@ -3,7 +3,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "About Premio Peptides | UK Research Peptide Supplier",
+  title: { absolute: "About Premio Peptides | UK Research Peptide Supplier" },
   description:
     "Premio Peptides is a trading name of BELL RED LIMITED. UK-based supplier of research-grade peptides with third-party testing, same-day dispatch, and dedicated institutional support.",
 };
