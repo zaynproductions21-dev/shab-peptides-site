@@ -1,3 +1,4 @@
+import { publishosAuth } from "@/lib/publishos-auth";
 import { NextRequest, NextResponse } from "next/server";
 
 export const runtime = "nodejs";
@@ -22,7 +23,7 @@ export async function PATCH(req: NextRequest, ctx: { params: Promise<{ orderId: 
     }
     const res = await fetch(`${PUBLISHOS_ORIGIN}/api/premio-order/${encodeURIComponent(orderId)}`, {
       method: "PATCH",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", ...(await publishosAuth()) },
       body: JSON.stringify(safe),
       cache: "no-store",
     });
