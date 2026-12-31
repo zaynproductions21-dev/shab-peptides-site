@@ -1,3 +1,4 @@
+import { publishosAuth } from "@/lib/publishos-auth";
 import { notFound } from "next/navigation";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -26,7 +27,7 @@ interface OrderShape {
 
 async function loadOrder(orderId: string): Promise<OrderShape | null> {
   try {
-    const res = await fetch(`${PUBLISHOS_ORIGIN}/api/premio-order`, { cache: "no-store" });
+    const res = await fetch(`${PUBLISHOS_ORIGIN}/api/premio-order`, { cache: "no-store", headers: await publishosAuth() });
     if (!res.ok) return null;
     const data = (await res.json()) as { orders?: OrderShape[] };
     return (data.orders || []).find((o) => o.orderId === orderId) || null;

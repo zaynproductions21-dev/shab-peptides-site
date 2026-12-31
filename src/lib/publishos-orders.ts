@@ -3,6 +3,8 @@
  * Keeps every fetch server-side (never exposes the origin to browsers).
  */
 
+import { publishosAuth } from "@/lib/publishos-auth";
+
 const BASE = process.env.PUBLISHOS_ORIGIN || "https://publishos-eosin.vercel.app";
 
 export interface PremioOrderItem {
@@ -53,7 +55,7 @@ export async function listOrders(status?: PremioOrderStatus): Promise<PremioOrde
   const url = status
     ? `${BASE}/api/premio-order?status=${status}`
     : `${BASE}/api/premio-order`;
-  const res = await fetch(url, { cache: "no-store" });
+  const res = await fetch(url, { cache: "no-store", headers: await publishosAuth() });
   if (!res.ok) throw new Error(`PublishOS orders ${res.status}`);
   const data = (await res.json()) as { orders?: PremioOrder[] };
   return data.orders || [];
@@ -70,7 +72,7 @@ export async function patchOrder(
 ): Promise<{ ok: boolean; error?: string }> {
   const res = await fetch(`${BASE}/api/premio-order/${orderId}`, {
     method: "PATCH",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", ...(await publishosAuth()) },
     body: JSON.stringify(body),
     cache: "no-store",
   });
